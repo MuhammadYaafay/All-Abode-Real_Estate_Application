@@ -1,4 +1,4 @@
-# Real Estate Application
+# All-Abode - Real Estate Application
 
 A full-stack real estate platform built with React, Node.js, Express, and MongoDB. This application allows users to browse properties, create listings, and communicate with potential buyers/sellers through an integrated chat system.
 
@@ -40,7 +40,7 @@ A full-stack real estate platform built with React, Node.js, Express, and MongoD
 
 1. **Clone the repository**
    ```bash
-   git clone [your-repository-url]
+   git clone https://github.com/MuhammadYaafay/realEstateApplication.git
    cd realEstateApplication
    ```
 
