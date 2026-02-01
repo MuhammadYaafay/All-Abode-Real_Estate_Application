@@ -40,9 +40,17 @@ function Register() {
           <input name="username" type="text" placeholder="Username" />
           <input name="email" type="text" placeholder="Email" />
           <input name="password" type="password" placeholder="Password" />
-          <button disabled={isLoading}>Register</button>
-          {error && <span>{error}</span>}
-          <Link to="/login">Do you have an account?</Link>
+          <button disabled={isLoading} className={isLoading ? 'loading' : ''}>
+            {isLoading ? (
+              <span className="button-loader"></span>
+            ) : (
+              'Create Account'
+            )}
+          </button>
+          {error && <div className="error-message">{error}</div>}
+          <div className="login-link">
+            Already have an account? <Link to="/login">Sign in</Link>
+          </div>
         </form>
       </div>
       <div className="imgContainer">

@@ -48,9 +48,17 @@ function Login() {
             placeholder="Username"
           />
           <input name="password" type="password" placeholder="Password" />
-          <button disabled={isLoading}>Login</button>
-          {error && <span>error</span>}
-          <Link to="/register">{"Don't"} you have an account?</Link>
+          <button disabled={isLoading} className={isLoading ? 'loading' : ''}>
+            {isLoading ? (
+              <span className="button-loader"></span>
+            ) : (
+              'Login'
+            )}
+          </button>
+          {error && <div className="error-message">{error}</div>}
+          <div className="register-link">
+            Don't have an account? <Link to="/register">Register here</Link>
+          </div>
         </form>
       </div>
       <div className="imgContainer">

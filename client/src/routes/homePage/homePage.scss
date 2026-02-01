@@ -1,4 +1,4 @@
-@import "../../responsive.scss";
+@use "../../mixins" as *;
 
 .homePage {
   display: flex;
