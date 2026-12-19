@@ -40,8 +40,8 @@ A full-stack real estate platform built with React, Node.js, Express, and MongoD
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/MuhammadYaafay/realEstateApplication.git
-   cd realEstateApplication
+   git clone https://github.com/MuhammadYaafay/All-Abode-Real_Estate_Application.git
+   cd All-Abode-Real_Estate_Application
    ```
 
 2. **Install server dependencies**
@@ -91,7 +91,7 @@ A full-stack real estate platform built with React, Node.js, Express, and MongoD
 ## 📁 Project Structure
 
 ```
-realEstateApplication/
+All-Abode-Real_Estate_Application/
 ├── api/                    # Backend server
 │   ├── controllers/        # Route controllers
 │   ├── middleware/         # Custom middleware
@@ -130,4 +130,4 @@ realEstateApplication/
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Released under the MIT License.
