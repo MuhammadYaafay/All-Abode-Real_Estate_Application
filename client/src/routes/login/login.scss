@@ -1,0 +1,112 @@
+.login {
+  height: 100%;
+  display: flex;
+
+  .formContainer {
+    flex: 3;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      input{
+        padding: 20px;
+        border: 1px solid gray;
+        border-radius: 5px;
+      }
+
+      button {
+        padding: 16px 24px;
+        border-radius: 8px;
+        border: none;
+        background-color: #1a73e8;
+        color: white;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        position: relative;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover:not(:disabled) {
+          background-color: #1557b0;
+          transform: translateY(-1px);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        &:active:not(:disabled) {
+          transform: translateY(0);
+        }
+
+        &:disabled {
+          background-color: #e0e0e0;
+          color: #9e9e9e;
+          cursor: not-allowed;
+        }
+
+        .button-loader {
+          width: 20px;
+          height: 20px;
+          border: 3px solid rgba(255, 255, 255, 0.3);
+          border-radius: 50%;
+          border-top-color: white;
+          animation: spin 1s ease-in-out infinite;
+        }
+      }
+
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+
+      .error-message {
+        color: #d32f2f;
+        background-color: #fde7e7;
+        padding: 12px 16px;
+        border-radius: 6px;
+        font-size: 14px;
+        margin-top: 8px;
+        text-align: center;
+      }
+
+      .register-link {
+        text-align: center;
+        color: #5f6368;
+        font-size: 14px;
+        margin-top: 16px;
+
+        a {
+          color: #1a73e8;
+          text-decoration: none;
+          font-weight: 500;
+          border-bottom: none;
+          margin-left: 4px;
+          transition: color 0.2s;
+
+          &:hover {
+            color: #1557b0;
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  .imgContainer {
+    flex: 2;
+    background-color: #fcf5f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img {
+      width: 100%;
+    }
+  }
+}
